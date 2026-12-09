@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "url": "https://github.com/ropick/bcbrowser-releases/releases/tag/v1.0.4",
-  "apkUrl": "https://github.com/ropick/bcbrowser-releases/releases/download/v1.0.4/bcbrowser.apk",
-  "notes": "**bcbrowser v1.0.4** — rilis APK sekarang publik, source tetap privat.\n\n- APK bisa diunduh tanpa login dari\n  [bcbrowser-releases](https://github.com/ropick/bcbrowser-releases/releases/latest).\n  Source code tetap berada di repo privat.\n- Dialog update mengarah ke halaman rilis publik dan tidak lagi meminta login GitHub.\n- Pengecek update otomatis (maksimal dua kali sehari) plus menu **Cek update**, dengan\n  mirror jsDelivr bila GitHub raw diblokir.\n- Fitur tetap: mode privat, VPN Cloudflare WARP otomatis, blokir iklan/pelacak,\n  HTTPS-only, dan pencarian DuckDuckGo.\n\nAset: `bcbrowser.apk` dan `bcbrowser.apk.sha256`.\n\nUpdate dari v1.0.1–v1.0.3 cukup dipasang menimpa (kunci tanda tangan sama). Pengguna\nv1.0.0 masih perlu uninstall sekali karena rilis itu memakai kunci debug.",
-  "sha256": "5687662e7f00bb1aa86035f67fc62d2d832a8968467a8412d747d9f5d46fffd0"
+  "versionCode": 6,
+  "versionName": "1.0.5",
+  "url": "https://github.com/ropick/bcbrowser-releases/releases/tag/v1.0.5",
+  "apkUrl": "https://github.com/ropick/bcbrowser-releases/releases/download/v1.0.5/bcbrowser.apk",
+  "notes": "**bcbrowser v1.0.5** — update bisa diunduh dan dipasang langsung dari aplikasi.\n\n- Dialog versi baru kini punya tombol **Unduh & pasang**. Aplikasi mengunduh APK dari\n  rilis publik, memverifikasi checksum SHA-256 terhadap manifest, lalu membuka\n  pemasang Android. Tidak perlu login atau menyalin berkas manual.\n- Jika Android belum mengizinkan pemasangan dari BC Browser, aplikasi membuka\n  pengaturan *Izinkan dari sumber ini* dan melanjutkan pemasangan setelah kembali.\n- Unduhan berjalan di penyimpanan privat aplikasi; tidak ada data penjelajahan yang\n  dikirim. Tombol **Buka halaman rilis** tetap tersedia sebagai cadangan.\n- Pengecek update otomatis (maksimal dua kali sehari) dan menu **Cek update** tetap\n  ada, dengan mirror jsDelivr bila GitHub raw diblokir.\n- Fitur tetap: mode privat, VPN Cloudflare WARP otomatis, blokir iklan/pelacak,\n  HTTPS-only, dan pencarian DuckDuckGo.\n\nAset: `bcbrowser.apk` dan `bcbrowser.apk.sha256`.\n\nUpdate dari v1.0.1–v1.0.4 cukup dipasang menimpa (kunci tanda tangan sama). Pengguna\nv1.0.0 masih perlu uninstall sekali karena rilis itu memakai kunci debug.",
+  "sha256": "1d90bc5b8ff9fa3abf45e651144e85a003f8135a68b5cb34863f12efdc525121"
 }
