@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "url": "https://github.com/ropick/bcbrowser/releases/tag/v1.0.1",
-  "notes": "Rilis pertama dengan kunci tanda tangan tetap, sehingga APK bisa di-update.",
-  "sha256": "6451ff439bf659b3735f8566b886c1bc65178519533e69a04795eac58fb93d47"
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "url": "https://github.com/ropick/bcbrowser/releases/tag/v1.0.2",
+  "notes": "**bcbrowser v1.0.2** — pengecek update otomatis (notifikasi).\n\n- Menu baru **Cek update**: aplikasi membaca manifest versi publik dan menampilkan dialog\n  jika ada versi lebih baru. Pengecekan otomatis berjalan maksimal dua kali sehari.\n- Dialog menampilkan versi terbaru, catatan rilis, dan tombol menuju halaman rilis.\n  APK tetap berada di repo privat; tidak ada unduhan otomatis.\n- Pengecekan update hanya mengirim permintaan ke berkas metadata publik tanpa data\n  pengguna, cookie, atau riwayat penjelajahan.\n- Semua fitur v1.0.1 tetap ada: mode privat, VPN Cloudflare WARP otomatis, blokir\n  iklan/pelacak, HTTPS-only, dan pencarian DuckDuckGo.\n\nAset: `bcbrowser.apk` dan `bcbrowser.apk.sha256`.\n\nUpdate dari v1.0.1 cukup dipasang menimpa (kunci tanda tangan sama). Pengguna v1.0.0\nmasih perlu uninstall sekali karena rilis itu memakai kunci debug.",
+  "sha256": "a354dcbfd12b5a822871a19924a76d0b1c5671c01e9c201a19f68ddfcaee0c34"
 }
