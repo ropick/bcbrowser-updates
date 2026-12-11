@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
-  "url": "https://github.com/ropick/bcbrowser-releases/releases/tag/v1.0.7",
-  "apkUrl": "https://github.com/ropick/bcbrowser-releases/releases/download/v1.0.7/bcbrowser.apk",
-  "notes": "**bcbrowser v1.0.7** — pilihan mesin pencari (DuckDuckGo atau Google).\n\n- Menu **Pengaturan** baru berisi pilihan **Mesin pencari**:\n  - **DuckDuckGo** (default, tetap privat), atau\n  - **Google**.\n- Pilihan berlaku untuk kotak pencarian di beranda dan untuk kata kunci yang diketik\n  langsung di bilah alamat. Beranda otomatis memakai mesin yang dipilih.\n- Pilihan disimpan di perangkat dan tidak dikirim ke mana pun.\n- Semua fitur tetap: mode privat, VPN Cloudflare WARP otomatis, blokir iklan/pelacak,\n  HTTPS-only, pengecek update, dan **unduh + pasang update** dari dalam aplikasi.\n\nAset: `bcbrowser.apk` dan `bcbrowser.apk.sha256`.\n\nUpdate dari v1.0.1–v1.0.6 cukup dipasang menimpa (kunci tanda tangan sama). Pengguna\nv1.0.0 masih perlu uninstall sekali karena rilis itu memakai kunci debug.",
-  "sha256": "68ca972aceaf8e9e577579c3c02d450220acafce1932cb5f16c2fa6079108a10"
+  "versionCode": 9,
+  "versionName": "1.0.8",
+  "url": "https://github.com/ropick/bcbrowser-releases/releases/tag/v1.0.8",
+  "apkUrl": "https://github.com/ropick/bcbrowser-releases/releases/download/v1.0.8/bcbrowser.apk",
+  "notes": "**bcbrowser v1.0.8** — User-Agent Chrome dan info/reconnect VPN.\n\n- Browser kini memakai **User-Agent Chrome mobile**, bukan penanda WebView. Beberapa\n  situs (termasuk Google) lebih jarang menampilkan halaman \"browser tidak didukung\"\n  atau CAPTCHA.\n- Menu baru **Info VPN & IP** (juga bisa lewat tekan-lama tombol VPN) menampilkan:\n  - status VPN,\n  - IP publik yang sedang dipakai,\n  - lokasi IP, dan\n  - status WARP.\n- Tombol **Sambung ulang (IP baru)** mendaftarkan ulang identitas WARP sehingga\n  alamat IP biasanya berubah. Berguna saat Google menampilkan CAPTCHA karena IP WARP\n  dipakai bersama banyak pengguna.\n- Semua fitur tetap: mode privat, VPN Cloudflare WARP otomatis, blokir iklan/pelacak,\n  HTTPS-only, pilihan mesin pencari, pengecek update, dan **unduh + pasang update**\n  dari dalam aplikasi.\n\nCatatan: SafeSearch yang terkunci ke *Filter* karena hukum lokal Indonesia atau\nkebijakan akun/jaringan tidak bisa dimatikan oleh aplikasi mana pun.\n\nAset: `bcbrowser.apk` dan `bcbrowser.apk.sha256`.\n\nUpdate dari v1.0.1–v1.0.7 cukup dipasang menimpa (kunci tanda tangan sama). Pengguna\nv1.0.0 masih perlu uninstall sekali karena rilis itu memakai kunci debug.",
+  "sha256": "eb34a3522526a2031b73dca59ce77f6f46444fdd2be62a6b7e1fbe4d01291d26"
 }
